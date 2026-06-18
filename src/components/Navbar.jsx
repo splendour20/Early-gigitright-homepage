@@ -23,13 +23,13 @@ function Navbar() {
 
         {/* CTA Button - now scrolls to RoleChoice section */}
         <button
-          onClick={handleScrollToRoleChoice}
-          className="flex items-center gap-2 font-semibold text-sm px-6 py-3 rounded-full transition-opacity duration-200 hover:opacity-90 cursor-pointer"
-          style={{ backgroundColor: '#FACC15', color: '#111827', border: 'none' }}
-        >
-          Join Gigitright
-          <ArrowRight size={16} strokeWidth={2} />
-        </button>
+  onClick={handleScrollToRoleChoice}
+  className="flex items-center gap-2 font-semibold text-xs md:text-sm px-4 md:px-6 py-2 md:py-3 rounded-full transition-opacity duration-200 hover:opacity-90 cursor-pointer"
+  style={{ backgroundColor: '#FACC15', color: '#111827', border: 'none' }}
+>
+  Join Gigitright
+  <ArrowRight size={16} strokeWidth={2} className="w-4 md:w-4" />
+</button>
 
       </div>
     </nav>
