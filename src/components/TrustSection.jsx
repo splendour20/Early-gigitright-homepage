@@ -65,10 +65,10 @@ const TrustSection = () => {
               }`}
               style={{ transitionDelay: `${0.1 + index * 0.1}s` }}
             >
-              {/* Icon box with light yellow background */}
+              {/* Icon box with light blue background and blue icon */}
               <div className="flex justify-center mb-4">
-                <div className="w-14 h-14 bg-[#fff5e0] rounded-xl flex items-center justify-center transition-all duration-300 group-hover:scale-110">
-                  <div className="text-[#ffc220]">{feature.icon}</div>
+                <div className="w-14 h-14 bg-[#EBF5FF] rounded-xl flex items-center justify-center transition-all duration-300 group-hover:scale-110">
+                  <div className="text-[#0071CE]">{feature.icon}</div>
                 </div>
               </div>
               <h3 className="text-xl font-bold mb-2" style={{ color: '#111827' }}>
