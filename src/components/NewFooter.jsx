@@ -172,13 +172,12 @@ function NewFooter() {
 </a>
               </li>
               <li>
-                <a
-                  href="#"
-                  className="text-sm hover:opacity-70 transition-opacity duration-200"
-                  style={{ color: 'rgba(255,255,255,0.8)' }}
+                <span
+                  className="text-sm"
+                  style={{ color: 'rgba(255,255,255,0.8)', cursor: 'default' }}
                 >
                   Privacy Policy
-                </a>
+                </span>
               </li>
             </ul>
           </div>
