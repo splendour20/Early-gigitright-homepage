@@ -41,65 +41,58 @@ function NewFooter() {
 
             {/* Social Icons */}
             <div className="flex items-center gap-3 mt-2 flex-wrap">
-
-              {/* LinkedIn */}
               <a
                 href="https://www.linkedin.com/company/gigitright/"
                 className="w-8 h-8 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity duration-200"
                 style={{ backgroundColor: 'rgba(255,255,255,0.15)' }}
               >
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="white">
-                  <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
-                  <circle cx="4" cy="4" r="2" fill="white"/>
+                  <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                  <circle cx="4" cy="4" r="2" fill="white" />
                 </svg>
               </a>
 
-              {/* Twitter/X */}
               <a
                 href="https://x.com/gigitright"
                 className="w-8 h-8 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity duration-200"
                 style={{ backgroundColor: 'rgba(255,255,255,0.15)' }}
               >
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="white">
-                  <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                  <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
                 </svg>
               </a>
 
-              {/* Instagram */}
               <a
                 href="https://www.instagram.com/gigitright"
                 className="w-8 h-8 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity duration-200"
                 style={{ backgroundColor: 'rgba(255,255,255,0.15)' }}
               >
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2">
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-                  <circle cx="12" cy="12" r="4"/>
-                  <circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/>
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none" />
                 </svg>
               </a>
 
-              {/* TikTok */}
               <a
                 href="https://www.tiktok.com/@gigitright"
                 className="w-8 h-8 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity duration-200"
                 style={{ backgroundColor: 'rgba(255,255,255,0.15)' }}
               >
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="white">
-                  <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"/>
+                  <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z" />
                 </svg>
               </a>
 
-              {/* Facebook */}
               <a
                 href="https://www.facebook.com/share/1BdzkGb3jT/?mibextid=wwXIfr"
                 className="w-8 h-8 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity duration-200"
                 style={{ backgroundColor: 'rgba(255,255,255,0.15)' }}
               >
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="white">
-                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
                 </svg>
               </a>
-
             </div>
           </div>
 
@@ -147,37 +140,39 @@ function NewFooter() {
             </p>
             <ul className="flex flex-col gap-3">
               <li>
-                <a
-                
-                  className="text-sm hover:opacity-70 transition-opacity duration-200"
+                <span
+                  className="text-sm cursor-default"
                   style={{ color: 'rgba(255,255,255,0.8)' }}
                 >
                   About Us
-                </a>
+                </span>
               </li>
               <li>
                 <a
                   href="mailto:hi@gigitright.com"
-  onClick={(e) => {
-    const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent)
-    if (!isMobile) {
-      e.preventDefault()
-      window.open('https://mail.google.com/mail/?view=cm&to=hi@gigitright.com', '_blank')
-    }
-  }}
-  className="text-sm hover:opacity-70 transition-opacity duration-200"
-  style={{ color: 'rgba(255,255,255,0.8)' }}
->
-  Contact
-</a>
+                  onClick={(e) => {
+                    const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent)
+                    if (!isMobile) {
+                      e.preventDefault()
+                      window.open('https://mail.google.com/mail/?view=cm&to=hi@gigitright.com', '_blank')
+                    }
+                  }}
+                  className="text-sm hover:opacity-70 transition-opacity duration-200"
+                  style={{ color: 'rgba(255,255,255,0.8)' }}
+                >
+                  Contact
+                </a>
               </li>
               <li>
-                <span
-                  className="text-sm"
-                  style={{ color: 'rgba(255,255,255,0.8)', cursor: 'default' }}
+                <a
+                  href="https://early.gigitright.com/privacy-policy/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm hover:opacity-70 transition-opacity duration-200"
+                  style={{ color: 'rgba(255,255,255,0.8)' }}
                 >
                   Privacy Policy
-                </span>
+                </a>
               </li>
             </ul>
           </div>
@@ -206,7 +201,6 @@ function NewFooter() {
               <ArrowRight size={16} strokeWidth={2} />
             </a>
           </div>
-
         </div>
 
         {/* Divider */}
@@ -221,7 +215,6 @@ function NewFooter() {
             © 2026 Gigitright. All rights reserved.
           </p>
         </div>
-
       </div>
     </footer>
   )
